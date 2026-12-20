@@ -51,7 +51,7 @@ A curated list of **Free** and **Open Source Software** (**FOSS**) for **Android
 ## ⚙ Utilities
 | App | Description |
 | --- | ----------- |
-| 🚧 _Coming soon_ | Productivity, file management, and customization tools. |
+| [**yoio**](https://github.com/bitchballout/yoio-bot) | Brazilian open-source Android chatbot (MIT), rule-based with no AI model; its YIO-3 engine learns words and sentence structures from conversation. Website: https://yoio.is-a.bot |
 
 [⬆ Back to Top](#-android-foss)
 
